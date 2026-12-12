@@ -108,6 +108,3 @@ Porte ouverte, température de 3,0 à 5,0 °C avant les 30 s : les mesures et la
 ![22](captures/22.png)
 ![23](captures/23.png)
 
-## Limites
-
-Simulation pédagogique ; seuils propres au scénario ; journal en RAM (perdu au redémarrage) ; pas de MQTT, d'interface web ni de clavier ; le buzzer n'est pas audible dans Wokwi et le LDR simulé est inversé.
